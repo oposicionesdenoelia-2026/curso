@@ -5,6 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Evaluación LOE-LOMLOE en Canarias: Educación Primaria (5.º Curso - Gran Canaria)</title>
     <style>
+        /* Evita que las tarjetas blancas se salgan de la pantalla en el móvil */
+        .container, section.card {
+          max-width: 100%;
+          overflow-x: hidden;
+            }
+
+    /* Caja con desplazamiento horizontal y vertical para las tablas */
+        .table-wrapper {
+          width: 100%;
+          max-height: 70vh;
+          overflow: auto;
+          margin: 1.2rem 0;
+          border: 1px solid var(--border);
+          border-radius: 8px;
+        }
+
+        .table-wrapper table {
+          width: max-content;
+          min-width: 100%;
+          margin: 0;
+          border-collapse: separate;
+          border-spacing: 0;
+        }
+
+        /* Fija la primera fila (cabecera) arriba */
+        .table-wrapper thead th,
+        .table-wrapper tr:first-child th {
+          position: sticky;
+          top: 0;
+          z-index: 2;
+        }
+
+        /* Fija la primera columna a la izquierda */
+        .table-wrapper th:first-child,
+        .table-wrapper td:first-child {
+          position: sticky;
+          left: 0;
+          z-index: 1;
+          background-color: #ffffff;
+          border-right: 2px solid var(--border);
+        }
+
+        /* Mantiene el color gris suave alterno en la primera columna */
+        .table-wrapper tr:nth-child(2n) td:first-child {
+          background-color: #f8fafc;
+        }
+
+        /* Esquina superior izquierda siempre visible por encima */
+        .table-wrapper thead th:first-child,
+        .table-wrapper tr:first-child th:first-child {
+          z-index: 3;
+          background-color: var(--soft-blue);
+        }
+
+        /* Mantiene el fondo azul oscuro en la esquina fija de la rúbrica */
+        .table-wrapper .rubric-table thead th:first-child,
+        .table-wrapper .rubric-table tr:first-child th:first-child {
+          background-color: #0369a1;
+        }
+
         :root {
             --primary: #0284c7;
             --primary-dark: #0369a1;
@@ -272,7 +332,7 @@
         <span class="badge">Clasificación y Funcionalidad</span>
         <h2>2. Tipos de Evaluación y para qué se utilizan</h2>
         <p>Dependiendo del momento en que se aplica, de su finalidad y de quiénes participan en ella, la normativa y las orientaciones de la Consejería de Educación de Canarias distinguen las siguientes modalidades:</p>
-
+<div class="table-wrapper">
         <table>
             <thead>
                 <tr>
@@ -310,6 +370,7 @@
                 </tr>
             </tbody>
         </table>
+</div>
 
         <div class="nav-footer">
             <a href="#marco-normativo">← Anterior: Marco Normativo</a>
@@ -327,7 +388,7 @@
         <div class="callout-warn">
             <strong>Nota aclaratoria importante:</strong> A diferencia de la bibliografía estatal o de otras comunidades autónomas (donde "instrumento" suele referirse a la rúbrica o examen), en <strong>Canarias</strong> el <strong>Instrumento de evaluación</strong> es la producción o desempeño del alumnado (<em>el qué</em>), mientras que el soporte con el que el docente registra y valora ese desempeño se denomina <strong>Herramienta de evaluación</strong> (<em>con qué</em>).
         </div>
-
+<div class="table-wrapper">
         <table>
             <thead>
                 <tr>
@@ -381,6 +442,7 @@
                 </tr>
             </tbody>
         </table>
+</div>
 
         <div class="nav-footer">
             <a href="#tipos-evaluacion">← Anterior: Tipos de Evaluación</a>
@@ -469,6 +531,7 @@
         <p>Así se articulan los tres elementos de la evaluación canaria a lo largo de las tres fases de la Situación de Aprendizaje en 5.º de Primaria:</p>
 
         <h3>A. Secuencia Completa: Criterio &rarr; Técnica &rarr; Instrumento &rarr; Herramienta</h3>
+       <div class="table-wrapper">
         <table>
             <thead>
                 <tr>
@@ -510,9 +573,10 @@
                 </tr>
             </tbody>
         </table>
-
+       </div>
         <h3>B. Ejemplo de Herramienta 1: Lista de Cotejo (Fase de Investigación - Criterio 2.2)</h3>
         <p><em>Herramienta utilizada por el docente y por el alumnado (especialmente útil para autorregular al alumnado con TDAH y guiar al alumnado INTARSE):</em></p>
+       <div class="table-wrapper">
         <table>
             <thead>
                 <tr>
@@ -549,9 +613,10 @@
                 </tr>
             </tbody>
         </table>
-
+       </div>
         <h3>C. Ejemplo de Herramienta 2: Rúbrica Inclusiva del Producto Final (Criterios 5.1 y 6.1)</h3>
         <p><em>Graduada conforme a las escalas de calificación de Canarias (IN, SU/BI, NT, SB) e integrando múltiples formas de expresión (DUA):</em></p>
+       <div class="table-wrapper">
         <table class="rubric-table">
             <thead>
                 <tr>
@@ -586,7 +651,7 @@
                 </tr>
             </tbody>
         </table>
-
+       </div>
         <div class="nav-footer">
             <a href="#atencion-neae">← Anterior: Atención al Alumnado NEAE</a>
             <a href="#inicio">↑ Volver al principio del documento</a>
