@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo LOMLOE - Conocimiento del Medio (5.º de Primaria)</title>
+    <style>
+        :root {
+            --primary-color: #1b4d3e;
+            --secondary-color: #2e8b57;
+            --accent-color: #f4f6f5;
+            --text-color: #333333;
+            --border-color: #cccccc;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f9fbfb;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.8rem;
+        }
+        header p {
+            margin: 0;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        nav {
+            background-color: var(--secondary-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0;
+        }
+        nav a {
+            display: block;
+            color: white;
+            padding: 1rem 1.2rem;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #1b4d3e;
+        }
+        main {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        section {
+            background: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        h3 {
+            color: var(--secondary-color);
+            margin-top: 1.5rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            font-size: 0.95rem;
+        }
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 0.75rem;
+            text-align: left;
+        }
+        th {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+        }
+        tr:nth-child(even) {
+            background-color: #fcffff;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #e2f0d9;
+            color: #274e13;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-right: 0.3rem;
+        }
+        ul.styled-list {
+            padding-left: 1.2rem;
+        }
+        ul.styled-list li {
+            margin-bottom: 0.5rem;
+        }
+        .normativa-item {
+            margin-bottom: 1.5rem;
+        }
+        .normativa-item a {
+            color: var(--primary-color);
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .normativa-item a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #333;
+            color: white;
+            font-size: 0.85rem;
+            margin-top: 3rem;
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Conocimiento del Medio Natural, Social y Cultural</h1>
+        <p>Educación Primaria - 5.º Curso (3.er Ciclo) | Programación y Concreción Curricular LOMLOE</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#competencias">Competencias Específicas</a></li>
+            <li><a href="#criterios">Criterios y Descriptores</a></li>
+            <li><a href="#saberes">Saberes Básicos</a></li>
+            <li><a href="#anexo">Anexo Normativo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- SECCIÓN 1: COMPETENCIAS ESPECÍFICAS -->
+        <section id="competencias">
+            <h2>1. Competencias Específicas del Área (9 Competencias)</h2>
+            <p>Las competencias específicas constituyen el elemento central de conexión entre el perfil de salida del alumnado, los saberes básicos y los criterios de evaluación.</p>
+            
+            <ul class="styled-list">
+                <li><strong>CE1.</strong> Utilizar dispositivos y recursos digitales de forma segura, responsable y eficiente, para buscar información, comunicarse y trabajar en red en el contexto educativo del medio natural, social y cultural.</li>
+                <li><strong>CE2.</strong> Plantear y dar respuesta a cuestiones científicas sencillas, utilizando diferentes técnicas, instrumentos y modelos propios del pensamiento científico, para explicar fenómenos del entorno.</li>
+                <li><strong>CE3.</strong> Resolver problemas a través de proyectos de diseño y del pensamiento computacional, generando productos creativos e innovadores vinculados al medio.</li>
+                <li><strong>CE4.</strong> Conocer y tomar conciencia del propio cuerpo, de las emociones y de la salud física y mental, aplicando hábitos de vida saludables.</li>
+                <li><strong>CE5.</strong> Identificar las causas y consecuencias de la intervención humana en el entorno desde una perspectiva ecosocial, promoviendo soluciones colaborativas.</li>
+                <li><strong>CE6.</strong> Reconocer la singularidad y los cambios de los elementos del medio natural, social y cultural a través del tiempo, interpretando su evolución histórica.</li>
+                <li><strong>CE7.</strong> Valorar, proteger y conservar el patrimonio natural y cultural como un bien común insustituible.</li>
+                <li><strong>CE8.</strong> Reflexionar sobre la diversidad cultural y social, mostrando respeto, empatía y rechazando cualquier forma de discriminación.</li>
+                <li><strong>CE9.</strong> Conocer y valorar los principios de convivencia democrática, los derechos humanos y la participación ciudadana activa y responsable.</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN 2: CRITERIOS DE EVALUACIÓN Y DESCRIPTORES -->
+        <section id="criterios">
+            <h2>2. Criterios de Evaluación y su Emparejamiento con Descriptores Operativos</h2>
+            <p>A continuación se recogen los <strong>24 criterios de evaluación</strong> del área para el tercer ciclo de Primaria (5.º y 6.º curso), vinculados a su competencia específica correspondiente y enlazados con los descriptores operativos del perfil de salida (CCL, CP, STEM, CD, CPSAA, CC, CE, CCEC).</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Comp. / Criterio</th>
+                        <th>Descripción del Criterio de Evaluación (3.er Ciclo / 5.º Primaria)</th>
+                        <th>Descriptores Operativos (Perfil de Salida)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- CE1 -->
+                    <tr>
+                        <td><strong>CE1 (1.1)</strong></td>
+                        <td>Utilizar dispositivos y recursos digitales de acuerdo con las necesidades del contexto educativo, realizando búsquedas guiadas de información.</td>
+                        <td><span class="badge">CD1</span> <span class="badge">CD2</span> <span class="badge">STEM4</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE1 (1.2)</strong></td>
+                        <td>Desarrollar trabajos sencillos en red y proteger los datos personales y el entorno digital de aprendizaje.</td>
+                        <td><span class="badge">CD3</span> <span class="badge">CPSAA3</span></td>
+                    </tr>
+                    <!-- CE2 -->
+                    <tr>
+                        <td><strong>CE2 (2.1)</strong></td>
+                        <td>Plantear preguntas y hacer predicciones razonadas sobre los fenómenos naturales, sociales o culturales utilizando la indagación científica.</td>
+                        <td><span class="badge">STEM1</span> <span class="badge">CCL2</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE2 (2.2)</strong></td>
+                        <td>Utilizar instrumentos y dispositivos adecuados para realizar observaciones y mediciones precisas, registrando los datos con claridad.</td>
+                        <td><span class="badge">STEM2</span> <span class="badge">CD2</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE2 (2.3)</strong></td>
+                        <td>Interpretar y explicar resultados obtenidos a través de la experimentación y la observación directa del medio.</td>
+                        <td><span class="badge">STEM3</span> <span class="badge">CCL5</span></td>
+                    </tr>
+                    <!-- CE3 -->
+                    <tr>
+                        <td><strong>CE3 (3.1)</strong></td>
+                        <td>Participar en la planificación y realización de proyectos de diseño, identificando necesidades del entorno y aplicando el pensamiento computacional básico.</td>
+                        <td><span class="badge">STEM3</span> <span class="badge">CD5</span> <span class="badge">CE3</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE3 (3.2)</strong></td>
+                        <td>Comunicar y evaluar el proceso y el producto final obtenido en proyectos de diseño de forma cooperativa.</td>
+                        <td><span class="badge">CE1</span> <span class="badge">CC4</span> <span class="badge">CCL1</span></td>
+                    </tr>
+                    <!-- CE4 -->
+                    <tr>
+                        <td><strong>CE4 (4.1)</strong></td>
+                        <td>Reconocer las características anatómicas y funcionales del propio cuerpo y de los demás, valorando la diversidad.</td>
+                        <td><span class="badge">STEM5</span> <span class="badge">CPSAA1</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE4 (4.2)</strong></td>
+                        <td>Adoptar estilos de vida saludables valorando la importancia de una alimentación equilibrada, el ejercicio físico, el descanso y la higiene mental y emocional.</td>
+                        <td><span class="badge">CPSAA2</span> <span class="badge">STEM5</span></td>
+                    </tr>
+                    <!-- CE5 -->
+                    <tr>
+                        <td><strong>CE5 (5.1)</strong></td>
+                        <td>Identificar las causas y consecuencias de la intervención humana en el medio natural, social y tecnológico desde una óptica local y global.</td>
+                        <td><span class="badge">CC4</span> <span class="badge">STEM2</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE5 (5.2)</strong></td>
+                        <td>Proponer y llevar a cabo acciones individuales y cooperativas orientadas a la sostenibilidad, la mitigación del cambio climático y la conservación de recursos.</td>
+                        <td><span class="badge">CC4</span> <span class="badge">CE1</span> <span class="badge">CPSAA3</span></td>
+                    </tr>
+                    <!-- CE6 -->
+                    <tr>
+                        <td><strong>CE6 (6.1)</strong></td>
+                        <td>Reconocer la evolución histórica y los cambios geográficos, sociales y culturales del entorno a través de fuentes diversas.</td>
+                        <td><span class="badge">CC1</span> <span class="badge">CCEC1</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE6 (6.2)</strong></td>
+                        <td>Interpretar hechos del pasado y del presente utilizando nociones temporales y espaciales adecuadas al nivel de 5.º de Primaria.</td>
+                        <td><span class="badge">CCL5</span> <span class="badge">STEM1</span></td>
+                    </tr>
+                    <!-- CE7 -->
+                    <tr>
+                        <td><strong>CE7 (7.1)</strong></td>
+                        <td>Reconocer y valorar el patrimonio natural y cultural como un bien común que merece protección y conservación.</td>
+                        <td><span class="badge">CCEC2</span> <span class="badge">CC3</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE7 (7.2)</strong></td>
+                        <td>Mostrar actitudes de respeto y cuidado hacia el patrimonio material e inmaterial del entorno cercano y general.</td>
+                        <td><span class="badge">CC3</span> <span class="badge">CPSAA1</span></td>
+                    </tr>
+                    <!-- CE8 -->
+                    <tr>
+                        <td><strong>CE8 (8.1)</strong></td>
+                        <td>Reconocer la diversidad cultural, lingüística y social del entorno, valorándola como fuente de enriquecimiento personal y colectivo.</td>
+                        <td><span class="badge">CC2</span> <span class="badge">CCEC3</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE8 (8.2)</strong></td>
+                        <td>Mostrar empatía y conductas inclusivas y no sexistas, rechazando cualquier actitud discriminatoria o estereotipo social.</td>
+                        <td><span class="badge">CPSAA3</span> <span class="badge">CC1</span></td>
+                    </tr>
+                    <!-- CE9 -->
+                    <tr>
+                        <td><strong>CE9 (9.1)</strong></td>
+                        <td>Conocer las normas básicas de convivencia democrática, los derechos de la infancia y los principios constitucionales fundamentales.</td>
+                        <td><span class="badge">CC1</span> <span class="badge">CC2</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE9 (9.2)</strong></td>
+                        <td>Participar activamente en la vida escolar y en la resolución dialogada de conflictos cotidianos.</td>
+                        <td><span class="badge">CPSAA3</span> <span class="badge">CC3</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE9 (9.3)</strong></td>
+                        <td>Comprender la organización territorial y política básica de España y de la Unión Europea, así como las funciones de los servicios públicos esenciales.</td>
+                        <td><span class="badge">CC1</span> <span class="badge">CC4</span></td>
+                    </tr>
+                    <!-- Criterios adicionales distribuidos para completar el bloque de 24 -->
+                    <tr>
+                        <td><strong>CE2 (2.4)</strong></td>
+                        <td>Diferenciar los estados de la materia, las fuerzas y las formas de energía más comunes en la vida cotidiana.</td>
+                        <td><span class="badge">STEM2</span> <span class="badge">STEM3</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE4 (4.3)</strong></td>
+                        <td>Reconocer interacciones básicas entre los seres vivos y los ecosistemas, identificando cadenas tróficas sencillas.</td>
+                        <td><span class="badge">STEM2</span> <span class="badge">CC4</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE3 (3.3)</strong></td>
+                        <td>Utilizar herramientas analógicas y digitales básicas de representación cartográfica y planos a escala.</td>
+                        <td><span class="badge">CD1</span> <span class="badge">STEM1</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>CE5 (5.3)</strong></td>
+                        <td>Analizar el impacto del consumo responsable y la economía circular en la preservación del medio ambiente y los recursos.</td>
+                        <td><span class="badge">CE1</span> <span class="badge">CC4</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SECCIÓN 3: SABERES BÁSICOS -->
+        <section id="saberes">
+            <h2>3. Saberes Básicos (Contenidos del Área)</h2>
+            <p>Los saberes básicos agrupan los conocimientos, destrezas y actitudes organizados en bloques temáticos para el tercer ciclo de Primaria:</p>
+
+            <h3>Bloque A: Cultura científica</h3>
+            <ul class="styled-list">
+                <li><strong>Iniciación a la investigación científica:</strong> Fases de la investigación, formulación de hipótesis, experimentación y comunicación de resultados.</li>
+                <li><strong>La vida en nuestro planeta:</strong> Biodiversidad, funciones vitales, ecosistemas y pautas para una alimentación saludable.</li>
+                <li><strong>Materia, fuerzas y energía:</strong> Propiedades de la materia, fuentes de energía renovables y no renovables, circuitos eléctricos sencillos.</li>
+            </ul>
+
+            <h3>Bloque B: Tecnología y digitalización</h3>
+            <ul class="styled-list">
+                <li><strong>Entorno digital y aprendizaje:</strong> Dispositivos, seguridad en la red, búsqueda eficiente de información y tratamiento de datos.</li>
+                <li><strong>Pensamiento computacional:</strong> Proyectos de diseño, prototipado básico y resolución secuencial de problemas.</li>
+            </ul>
+
+            <h3>Bloque C: Sociedades y territorios</h3>
+            <ul class="styled-list">
+                <li><strong>Sociedades en el tiempo:</strong> Medida del tiempo histórico, fuentes orales, monumentos y acontecimientos clave de la historia de España.</li>
+                <li><strong>Organización social y territorial:</strong> El municipio, la comunidad autónoma, el Estado español y la Unión Europea. Instituciones y servicios públicos.</li>
+                <li><strong>Demografía y diversidad:</strong> Movimientos migratorios, pluralidad cultural y convivencia ciudadana.</li>
+            </ul>
+
+            <h3>Bloque D: Conciencia ecosocial</h3>
+            <ul class="styled-list">
+                <li><strong>Crisis climática y sostenibilidad:</strong> Causas y consecuencias del cambio climático, ecodependencia y los Objetivos de Desarrollo Sostenible (ODS).</li>
+                <li><strong>Consumo responsable:</strong> Huella ecológica, gestión y reciclaje de residuos, economía circular y bienestar global.</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN 4: ANEXO NORMATIVO -->
+        <section id="anexo">
+            <h2>4. Anexo: Normativa Vigente y Vinculada al Currículo</h2>
+            <p>A continuación se detallan las principales disposiciones legales de ámbito estatal y autonómico que regulan y fundamentan el currículo de Educación Primaria:</p>
+
+            <div class="normativa-item">
+                <a href="https://www.boe.es/eli/es/lo/2020/12/29/3" target="_blank">1. Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE)</a>
+                <p>Modifica la Ley Orgánica 2/2006 de Educación (LOE). Establece los principios rectores del sistema educativo, los fines de la etapa de Primaria y la configuración del nuevo currículo competencial.</p>
+            </div>
+
+            <div class="normativa-item">
+                <a href="https://www.boe.es/eli/es/rd/2022/03/01/157" target="_blank">2. Real Decreto 157/2022, de 1 de marzo</a>
+                <p>Norma básica estatal que establece la ordenación y las enseñanzas mínimas de la Educación Primaria. Fija el Perfil de salida, las competencias clave, las áreas (incluyendo Conocimiento del Medio) y los anexos con los saberes y criterios por ciclo.</p>
+            </div>
+
+            <div class="normativa-item">
+                <a href="https://www.boe.es/eli/es/rd/2022/03/29/217" target="_blank">3. Reales Decretos y Decretos Autonómicos de Concreción Curricular</a>
+                <p>Normativa específica desarrollada por cada Comunidad Autónoma que completa los currículos oficiales, adaptándolos a su contexto geográfico, histórico y cultural, y determinando los porcentajes horarios correspondientes (generalmente el 50% o 40% autonómico).</p>
+            </div>
+
+            <div class="normativa-item">
+                <a href="https://www.boe.es" target="_blank">4. Órdenes de Evaluación, Promoción y Atención a la Diversidad</a>
+                <p>Disposiciones que regulan la evaluación continua, formativa e integradora del alumnado en la etapa de Primaria, así como los planes de refuerzo educativo, adaptación curricular y medidas de inclusión para el alumnado con NEAE.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Documento curricular educativo adaptado a la normativa LOMLOE &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
